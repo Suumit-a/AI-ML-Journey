@@ -34,3 +34,4 @@ print("The morning sun begins to rise," +my_thinking)
 print("And paints with" +with_ +"gold the open skies.")
 print( my_thinking + "The sleepy world wakes up anew,")
 print("Beneath a dome of bright, clear blue." + with_)
+
